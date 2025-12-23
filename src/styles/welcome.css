@@ -1,0 +1,39 @@
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  flex: 1; /* ✅ THIS IS THE KEY FIX */
+}
+
+.welcome-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.welcome-subtitle {
+  font-size: 14px;
+  color: #8a8a8a;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.welcome-buttons {
+  margin-bottom: 16px;
+}
+
+.welcome-buttons .primary-btn {
+  margin-bottom: 12px;
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 14px;
+  background: #e6d9ff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}

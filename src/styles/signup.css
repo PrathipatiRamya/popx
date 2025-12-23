@@ -1,0 +1,16 @@
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin: 10px 0 24px;
+}
+
+.radio {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.radio input {
+  accent-color: #6c2bd9;
+}
